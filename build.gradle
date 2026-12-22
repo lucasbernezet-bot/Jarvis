@@ -1,0 +1,15 @@
+plugins {
+    id 'com.android.application' version '8.7.3'
+}
+
+android {
+    namespace 'com.lucas.jarvis'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'com.lucas.jarvis'
+        minSdk 26
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+    }
+}
